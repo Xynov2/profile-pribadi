@@ -1,0 +1,241 @@
+.back-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #0d6efd;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #084ec1;
+    color: white;
+}
+
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5; /* abu-abu muda */
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #333; /* latar belakang gelap */
+    color: #fff; /* teks putih */
+    text-align: center; /* rata tengah */
+    padding: 20px 0; /* jarak atas-bawah */
+}
+
+header h1 {
+    margin-bottom: 10px; /* jarak bawah judul */
+    font-size: 2em; /* ukuran font besar */
+}
+
+/* Navbar */
+nav {
+    background-color: #555; /* warna abu gelap untuk navbar */
+}
+
+nav ul {
+    list-style: none; /* hilangkan bullet default */
+    display: flex; /* tata menu secara horizontal */
+    justify-content: center; /* posisikan menu di tengah */
+}
+
+nav ul li {
+    margin: 0 15px; /* beri jarak antar menu */
+}
+
+nav ul li a {
+    text-decoration: none; /* hilangkan garis bawah */
+    color: #fff; /* teks putih */
+    font-weight: bold; /* teks tebal */
+    padding: 10px; /* ruang klik lebih besar */
+    display: inline-block; /* supaya padding berfungsi */
+    transition: background 0.3s; /* animasi halus saat hover */
+}
+
+nav ul li a:hover {
+    background-color: #777; /* warna abu lebih terang saat hover */
+    border-radius: 5px; /* sudut membulat */
+}
+
+/* ========= STYLING SECTION UMUM ========= */
+section {
+    padding: 40px; /* ruang dalam section */
+    width: 80%; /* lebar section 80% halaman */
+    margin: 30px auto; /* posisi di tengah dengan jarak
+    vertikal */
+    background: #fff; /* latar putih */
+    border: 1px solid #ddd; /* border tipis abu muda */
+    border-radius: 10px; /* sudut membulat */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08); /* efek bayangan */
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s; /* animasi hover */
+}
+
+/* Efek saat hover */
+section:hover {
+    transform: translateY(-3px); /* naik sedikit saat diarahkan
+    kursor */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* bayangan lebih tebal
+    */
+}
+
+/* Judul Section */
+section h2 {
+    font-size: 1.6em; /* ukuran lebih besar dari teks
+    biasa */
+    color: #222; /* warna teks gelap */
+    border-left: 5px solid #555; /* garis vertikal di kiri judul
+    */
+    padding-left: 10px; /* jarak antara teks dan garis
+    */
+    margin-bottom: 20px; /* jarak ke bawah */
+}
+
+/* ========= SECTION HOME ========= */
+#home {
+    text-align: center; /* semua konten rata tengah */
+}
+#home p {
+    font-size: 1.1em; /* teks sedikit lebih besar */
+    color: #444; /* warna abu tua */
+}
+
+/* ========= SECTION TENTANG ========= */
+#tentang img {
+    display: block;
+    margin: 0 auto 20px; /* posisikan di tengah + jarak bawah */
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* isi penuh tanpa merusak proporsi */
+    border-radius: 50%; /* jadikan foto bulat */
+    border: 3px solid #555; /* garis tepi abu */
+}
+#tentang table {
+    width: 100%; /* tabel memenuhi section */
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+#tentang th,
+#tentang td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #999; /* garis tepi tabel */
+}
+#tentang th {
+    background-color: #eee; /* latar abu untuk header tabel */
+    width: 30%;
+}
+
+/* ========= SECTION RIWAYAT ========= */
+#riwayat h2 {
+    text-align: center;
+    border-left: none;
+    padding-left: 0;
+}
+
+#riwayat table {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#riwayat th,
+#riwayat td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+#riwayat th {
+    background-color: #333;
+    color: white;
+}
+
+#riwayat tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#riwayat tr:hover {
+    background-color: #e0e0e0;
+}
+
+/* ========= SECTION HOBI ========= */
+
+/* Judul tengah */
+#hobi h2,
+#hobi h3 {
+    text-align: center;
+    border-left: none;
+    padding-left: 0;
+}
+
+/* LIST HOBI */
+.daftar-hobi {
+    list-style: none; /* hilangkan bullet */
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0;
+}
+
+/* tiap item hobi */
+.daftar-hobi li {
+    display: flex; /* biar gambar & teks sejajar */
+    align-items: center;
+    gap: 15px; /* jarak gambar dan teks */
+    background: #fff;
+    padding: 12px 16px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* gambar hobi */
+.daftar-hobi img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #999;
+}
+
+/* teks hobi */
+.daftar-hobi span {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #222;
+}
+
+/* LIST KEAHLIAN */
+.daftar-keahlian {
+    list-style-type: decimal;
+    max-width: 400px;
+    margin: 20px auto;
+    padding-left: 30px;
+}
+
+/* item keahlian */
+.daftar-keahlian li {
+    margin-bottom: 10px;
+    text-align: left;
+    color: #222;
+}
